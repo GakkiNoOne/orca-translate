@@ -11,7 +11,7 @@ const base: TrStatus = {
   port: 9333,
   hasKey: false,
   settings: { provider: 'openai', baseUrl: 'https://api.deepseek.com', model: 'deepseek-chat', timeoutSec: 30 },
-  dataDir: '/home/me/.orca/orca-translate',
+  dataDir: '~/.orca/orca-translate',
   error: null
 }
 

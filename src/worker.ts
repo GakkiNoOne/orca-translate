@@ -11,6 +11,8 @@ import { fileURLToPath } from 'node:url'
 
 const PORT = 9333
 const DATA_DIR = join(homedir(), '.orca', 'orca-translate')
+/** 面板上显示的数据目录：不带用户名 */
+const DATA_DIR_LABEL = process.platform === 'win32' ? '%USERPROFILE%\\.orca\\orca-translate' : '~/.orca/orca-translate'
 const CONFIG_FILE = join(DATA_DIR, 'config.json')
 const PID_FILE = join(DATA_DIR, 'injector.pid')
 const LOG_FILE = join(DATA_DIR, 'injector.log')
@@ -163,7 +165,7 @@ async function status(orca: OrcaWorkerApi): Promise<TrStatus> {
     port: PORT,
     hasKey: (await readKey(orca)) !== '',
     settings: await readSettings(orca),
-    dataDir: DATA_DIR,
+    dataDir: DATA_DIR_LABEL,
     error: lastError
   }
 }

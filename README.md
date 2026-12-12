@@ -2,6 +2,8 @@
 
 [Orca](https://github.com/stablyai/orca) 聊天翻译插件：用中文写，发出去是英文；英文回复一键看中文。
 
+![演示](docs/demo.gif)
+
 - 输入框旁「ZH→EN」开关（按对话单独开），回车时先把中文翻成英文再发送；`Option+回车`（Windows `Alt+回车`）发原文
 - 回复和自己的消息上有「EN | ZH」，点一下切换译文
 - 翻译接口：OpenAI 兼容（默认 DeepSeek）或 Anthropic `/v1/messages`，可填中转地址
